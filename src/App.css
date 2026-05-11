@@ -1,0 +1,368 @@
+.counter {
+  font-size: 24px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  color: var(--accent);
+  background: var(--accent-bg);
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+  margin-bottom: 24px;
+  font-weight: 600;
+}
+
+.counter:hover {
+  border-color: var(--accent-border);
+  transform: translateY(-2px);
+}
+
+.counter:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Hero */
+
+.hero {
+  position: relative;
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero .base,
+.hero .framework,
+.hero .vite {
+  inset-inline: 0;
+  margin: 0 auto;
+}
+
+.hero .base {
+  width: 220px;
+  position: relative;
+  z-index: 0;
+}
+
+.hero .framework,
+.hero .vite {
+  position: absolute;
+}
+
+.hero .framework {
+  z-index: 1;
+  top: 34px;
+  height: 38px;
+
+  transform:
+    perspective(2000px) rotateZ(300deg) rotateX(44deg) rotateY(39deg) scale(1.6);
+}
+
+.hero .vite {
+  z-index: 0;
+  top: 125px;
+  height: 36px;
+  width: auto;
+
+  transform:
+    perspective(2000px) rotateZ(300deg) rotateX(40deg) rotateY(39deg) scale(1);
+}
+
+/* Center */
+
+#center {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+
+  place-content: center;
+  place-items: center;
+
+  flex-grow: 1;
+}
+
+@media (max-width: 1024px) {
+  #center {
+    padding: 32px 20px 24px;
+    gap: 22px;
+  }
+}
+
+/* Next Steps */
+
+#next-steps {
+  display: flex;
+  border-top: 1px solid var(--border);
+  text-align: left;
+}
+
+#next-steps>div {
+  flex: 1 1 0;
+  padding: 42px;
+}
+
+@media (max-width: 1024px) {
+  #next-steps>div {
+    padding: 28px 20px;
+  }
+}
+
+#next-steps .icon {
+  margin-bottom: 18px;
+  width: 28px;
+  height: 28px;
+}
+
+@media (max-width: 1024px) {
+  #next-steps {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* Docs */
+
+#docs {
+  border-right: 1px solid var(--border);
+}
+
+@media (max-width: 1024px) {
+  #docs {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+}
+
+/* Social / Links */
+
+#next-steps ul {
+  list-style: none;
+  padding: 0;
+
+  display: flex;
+  gap: 12px;
+
+  margin: 32px 0 0;
+}
+
+#next-steps ul .logo {
+  height: 22px;
+}
+
+#next-steps ul a {
+  color: var(--text-h);
+
+  font-size: 24px;
+  font-weight: 600;
+
+  border-radius: 10px;
+  background: var(--social-bg);
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 12px 22px;
+
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+#next-steps ul a:hover {
+  box-shadow: var(--shadow);
+  transform: translateY(-3px);
+}
+
+#next-steps ul a .button-icon {
+  height: 22px;
+  width: 22px;
+}
+
+@media (max-width: 1024px) {
+  #next-steps ul {
+    margin-top: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  #next-steps ul li {
+    flex: 1 1 calc(50% - 8px);
+  }
+
+  #next-steps ul a {
+    width: 100%;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+}
+
+/* Spacer */
+
+#spacer {
+  height: 100px;
+  border-top: 1px solid var(--border);
+}
+
+@media (max-width: 1024px) {
+  #spacer {
+    height: 60px;
+  }
+}
+
+/* Ticks */
+
+.ticks {
+  position: relative;
+  width: 100%;
+}
+
+.ticks::before,
+.ticks::after {
+  content: "";
+  position: absolute;
+  top: -4.5px;
+  border: 5px solid transparent;
+}
+
+.ticks::before {
+  left: 0;
+  border-left-color: var(--border);
+}
+
+.ticks::after {
+  right: 0;
+  border-right-color: var(--border);
+}
+
+/* Section Titles */
+
+.section h2 {
+  font-size: 58px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: var(--text-h);
+}
+
+/* Certification Cards */
+
+.certifications {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.cert-card {
+  background: #1e293b;
+  padding: 35px;
+  border-radius: 20px;
+  width: 350px;
+
+  transition: all 0.3s ease;
+
+  border: 1px solid var(--accent-border);
+}
+
+.cert-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow);
+}
+
+.cert-card h4 {
+  font-size: 34px;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+.cert-card p {
+  font-size: 22px;
+  line-height: 1.8;
+  margin-bottom: 14px;
+}
+
+/* Buttons */
+
+.btn-outline,
+.btn-primary,
+.btn-secondary {
+  font-size: 22px;
+  padding: 14px 26px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: var(--accent);
+  color: white;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.btn-outline:hover,
+.btn-primary:hover,
+.btn-secondary:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow);
+}
+
+/* Certificate Modal */
+
+.certificate-modal {
+  font-size: 22px;
+}
+
+.certificate-modal h2 {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.cert-issuer {
+  font-size: 26px;
+  margin-top: 10px;
+}
+
+.meta-label {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.meta-value {
+  font-size: 22px;
+}
+
+.cert-description h3,
+.cert-skills h3,
+.cert-verification h3,
+.cert-download h3 {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+.cert-description p,
+.cert-verification p,
+.cert-download p {
+  font-size: 22px;
+  line-height: 2;
+}
+
+/* Skills */
+
+.skills-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.skill-tag {
+  font-size: 20px;
+
+  padding: 10px 18px;
+
+  border-radius: 30px;
+
+  background: var(--accent-bg);
+  color: var(--accent);
+
+  font-weight: 600;
+}
